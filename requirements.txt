@@ -1,0 +1,36 @@
+# FastAPI & Server
+fastapi
+uvicorn[standard]
+
+# Database & Vector DB
+psycopg2-binary
+qdrant-client
+
+# LlamaIndex Core & Integrations
+llama-index
+llama-index-embeddings-huggingface
+llama-index-llms-openai-like
+
+# Sentence Transformers (for Embedding & Reranker)
+sentence-transformers
+torch
+# หมายเหตุ: torch อาจจะติดตั้งนานและใหญ่ แนะนำให้ติดตั้งเวอร์ชันที่เหมาะกับ OS ของคุณโดยตรง
+
+# Admin Panel & Data Handling
+streamlit
+pandas
+python-docx
+matplotlib
+
+# Configuration & Logging
+python-dotenv
+python-json-logger
+tiktoken
+
+# Monitoring
+prometheus-fastapi-instrumentator
+
+# Testing Framework
+pytest
+pytest-asyncio
+pytest-cov
